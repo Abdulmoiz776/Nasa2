@@ -1,0 +1,2 @@
+period,duration,depth,transit_snr,bls_sde,n_transits,flux_mean,flux_std,flux_skew,n_points,baseline_days,object_id,fits_file,label
+5.799950158431574,0.073,0.06795148194011573,6.604720724084634,19.667488874931557,13,0.9993758328376524,0.010288320244294444,-3.970374651979357,3497,79.97004721907433,EPIC_201569483_lightcurve,downloads\lightcurves\EPIC_201569483_lightcurve.fits,0

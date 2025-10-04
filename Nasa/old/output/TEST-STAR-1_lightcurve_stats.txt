@@ -1,0 +1,22 @@
+Light Curve Summary: TEST-STAR-1
+Generated: 2025-10-02 20:22:06.791
+
+Data Points: 4781
+Time Range: 0.000000 to 100.000000 BJD_TDB
+Duration: 100.000 days
+
+Flux Statistics:
+  Median flux: 106480.7
+  Flux range: 103895.6 to 108169.3
+  Median uncertainty: 464.2
+  Median SNR: 229.4
+  Relative precision: 0.436%
+
+Detrended Flux Statistics:
+  Standard deviation: 0.004516
+  MAD scatter: 0.003004
+
+Centroid Statistics:
+  RMS motion: 0.0094 pixels
+  X range: 4.971 to 5.019
+  Y range: 4.979 to 5.027

@@ -1,0 +1,2 @@
+period_days,duration_hours,depth_ppm,baseline_days,n_transits,bls_power,flux_std,n_points,archive_status,archive_data
+5.799259851970394,1.7040000000000002,66692.97099666996,82.15628713127808,14,0.09785495236797853,0.017844692700372047,3555,found,"{'epic_number': {0: 201569483}, 'k2_campaign_str': {0: 1}, 'k2_type': {0: 'STAR'}, 'ra': {0: 167.171299}, 'dec': {0: 1.577513}, 'source_query': {0: 'query_2'}}"
